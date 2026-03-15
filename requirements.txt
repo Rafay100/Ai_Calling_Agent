@@ -1,0 +1,45 @@
+# FastAPI and ASGI server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Twilio for voice calls
+twilio>=8.11.0
+
+# OpenAI for Whisper STT and GPT LLM
+openai>=1.12.0
+
+# ElevenLabs for Text-to-Speech
+elevenlabs>=0.2.27
+
+# PostgreSQL database
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.25
+alembic>=1.13.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# HTTP client for async requests
+httpx>=0.26.0
+aiohttp>=3.9.0
+
+# Audio processing
+pydub>=0.25.1
+
+# Validation and settings (use latest compatible versions)
+pydantic>=2.6.0
+pydantic-settings>=2.1.0
+
+# Logging and monitoring
+structlog>=24.1.0
+
+# Utilities (use bcrypt directly instead of passlib[bcrypt] to avoid Rust compilation)
+python-jose[cryptography]>=3.3.0
+passlib>=1.7.4
+bcrypt>=4.1.0
+
+# Testing (optional - for development)
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+pytest-cov>=4.1.0

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Calling Agent - Intelligent Voice Assistant | Built by Rafay</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-content container">
+            <a href="/" class="navbar-brand">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+                AI Calling Agent
+            </a>
+            <ul class="navbar-links">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/admin">Dashboard</a></li>
+                <li><a href="/docs">API Docs</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>🤖 AI-Powered Voice Assistant</h1>
+            <p>Transform your customer communications with intelligent, automated phone call handling powered by state-of-the-art AI technology.</p>
+            
+            <div class="hero-stats" id="heroStats">
+                <div class="stat-card">
+                    <h3 id="totalCalls">-</h3>
+                    <p>Total Calls</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="completedCalls">-</h3>
+                    <p>Completed</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="avgDuration">-</h3>
+                    <p>Avg Duration</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="avgSentiment">-</h3>
+                    <p>Avg Sentiment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="main-content">
+        <div class="container">
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-title">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/>
+                        </svg>
+                        Speech-to-Text
+                    </div>
+                    <p class="text-muted">Advanced Whisper AI transcribes caller speech with high accuracy and supports multiple languages automatically.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                        AI Conversations
+                    </div>
+                    <p class="text-muted">GPT-4 powered natural language understanding for intelligent, context-aware conversations with callers.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15.536a5 5 0 001.414 1.414m2.828-9.9a9 9 0 012.728-2.728"/>
+                        </svg>
+                        Natural Speech
+                    </div>
+                    <p class="text-muted">ElevenLabs generates human-like voice responses with emotional depth and natural intonation.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                        Analytics Dashboard
+                    </div>
+                    <p class="text-muted">Comprehensive call analytics, sentiment analysis, and performance metrics at your fingertips.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        Auto Summaries
+                    </div>
+                    <p class="text-muted">AI-generated call summaries and transcripts for easy review and quality assurance.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                        </svg>
+                        Enterprise Security
+                    </div>
+                    <p class="text-muted">Secure data handling with encrypted storage and compliance-ready architecture.</p>
+                </div>
+            </div>
+
+            <!-- Use Cases -->
+            <div class="card mt-2">
+                <div class="card-header">
+                    <h2 class="card-title">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                        Use Cases
+                    </h2>
+                </div>
+                <div class="grid-2">
+                    <div>
+                        <h3 style="margin-bottom: 1rem; color: var(--primary);">📞 Customer Support</h3>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ 24/7 automated call handling</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ FAQ answering</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Issue triage and routing</li>
+                            <li style="padding: 0.5rem 0;">✓ Multi-language support</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 style="margin-bottom: 1rem; color: var(--primary);">📅 Appointment Scheduling</h3>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Automated booking</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Reminder calls</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Rescheduling assistance</li>
+                            <li style="padding: 0.5rem 0;">✓ Calendar integration</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 style="margin-bottom: 1rem; color: var(--primary);">💼 Sales & Lead Qualification</h3>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Initial lead screening</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Information collection</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Product recommendations</li>
+                            <li style="padding: 0.5rem 0;">✓ Follow-up scheduling</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 style="margin-bottom: 1rem; color: var(--primary);">🏥 Healthcare & Services</h3>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Patient intake</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Symptom assessment</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border);">✓ Test results notification</li>
+                            <li style="padding: 0.5rem 0;">✓ Prescription refills</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="card text-center" style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white;">
+                <h2 style="font-size: 2rem; margin-bottom: 1rem;">Ready to Transform Your Communications?</h2>
+                <p style="margin-bottom: 2rem; opacity: 0.9;">Get started with AI Calling Agent today and never miss an important call again.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="/admin" class="btn" style="background: white; color: var(--primary);">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                        View Dashboard
+                    </a>
+                    <a href="/docs" class="btn" style="background: rgba(255,255,255,0.2); color: white; border: 2px solid white;">
+                        API Documentation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AI Calling Agent. Built by Rafay - AI Engineer.</p>
+            <p style="margin-top: 0.5rem; opacity: 0.7;">
+                <a href="/docs">API Docs</a> • 
+                <a href="/admin">Dashboard</a> • 
+                <a href="/health">Health Check</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+    <script>
+        // Load stats on homepage
+        document.addEventListener('DOMContentLoaded', async () => {
+            try {
+                const response = await fetch('/api/analytics');
+                const data = await response.json();
+                
+                document.getElementById('totalCalls').textContent = data.overview.total_calls || 0;
+                document.getElementById('completedCalls').textContent = data.overview.completed_calls || 0;
+                document.getElementById('avgDuration').textContent = 
+                    data.duration.average_minutes ? `${data.duration.average_minutes} min` : '0 min';
+                document.getElementById('avgSentiment').textContent = 
+                    (data.sentiment.average_score * 100).toFixed(0) + '%';
+            } catch (error) {
+                console.error('Error loading stats:', error);
+            }
+        });
+    </script>
+</body>
+</html>
